@@ -1,0 +1,17 @@
+Hello world! This is a simple test.
+This test includes several words, and some words appear more than once.
+
+Well-known people often write well-known books.
+However, not every well-known idea is a good idea.
+
+Here are some tricky cases:
+hello Hello HELLO
+test-test test test
+-
+---
+word- -word
+
+In a fast-paced world, people rely on technology-based tools.
+Some tools are user-friendly, while others are not-so-friendly.
+
+Finally, this is the end of the test. Test test test!
